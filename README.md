@@ -1,16 +1,30 @@
-# pocket_ssh
+# ObServer
 
-A Pocket SSH project.
+**A mobile SSH server monitoring and management tool built with Flutter.**
 
-## Getting Started
+Observer is a mobile application that allows you to remotely connect to your servers over SSH, monitor system metrics, execute terminal commands, and manage frequently used operations through customizable shortcuts.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- **SSH Connections** — Connect to remote servers securely using SSH.
+- **System Monitoring** — Monitor important server metrics, such as CPU usage, memory consumption, disk space, and more.
+- **Integrated Terminal** — Access your server's shell directly from your mobile device.
+- **Command Shortcuts** — Create and use shortcuts for frequently executed commands.
+- **Remote Management** — Keep track of your infrastructure and perform common administrative tasks wherever you are.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** — Cross-platform mobile application framework.
+- **Dart** — Application development language.
+- **SSH** — Secure remote server communication.
+
+## Demo
+
+[Watch demo](./docs/2026-02-24 09-55-50.mp4)
+
+## Project Goals
+
+Observer aims to make remote server monitoring and basic infrastructure management accessible from a mobile device.
+
+Instead of relying on a desktop terminal for every operation, Observer brings essential server information and frequently used commands into one compact interface.
+
