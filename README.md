@@ -20,9 +20,9 @@ Observer is a mobile application that allows you to remotely connect to your ser
 
 ## Demo
 
-[Screenshot](./docs/screenshot.png)
+![Screenshot](./docs/screenshot.png)
 
-[Watch demo](./docs/demo.gif)
+![Watch demo](./docs/demo.gif)
 
 ## Project Goals
 
